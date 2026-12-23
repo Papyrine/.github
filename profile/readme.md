@@ -59,7 +59,7 @@ From Latin *papyrus* (paper / papyrus plant) + the suffix *-ine* (meaning "of, r
 
 | Project | NuGet | Description |
 | --- | --- | --- |
-| [OpenXmlStreaming](https://github.com/Papyrine/OpenXmlStreaming) | [![NuGet](https://img.shields.io/nuget/v/OpenXmlStreaming.svg)](https://www.nuget.org/packages/OpenXmlStreaming/) | Forward-only writer for `.docx`/`.xlsx`/`.pptx` that streams directly to non-seekable targets (HTTP responses, cloud uploads) without buffering the whole package in memory. |
+| [OpenXmlKit](https://github.com/Papyrine/OpenXmlKit) | [![NuGet](https://img.shields.io/nuget/v/OpenXmlKit.svg)](https://www.nuget.org/packages/OpenXmlKit/) | Ergonomic wrapper over the OpenXML SDK for building and reading Word documents. Includes a forward-only writer for `.docx`/`.xlsx`/`.pptx` that streams directly to non-seekable targets (HTTP responses, cloud uploads) without buffering the whole package in memory. |
 | [IconifyBundle](https://github.com/Papyrine/IconifyBundle) | [![NuGet](https://img.shields.io/nuget/v/IconifyBundle.svg)](https://www.nuget.org/packages/IconifyBundle/) | Strongly-typed [Iconify](https://iconify.design/) icons for .NET. A source generator bundles only the icons you reference — baked into the assembly (Resource mode) or written to build output as `.svg` files (Disk mode) — with Blazor helpers included. |
 
 
@@ -77,4 +77,4 @@ From Latin *papyrus* (paper / papyrus plant) + the suffix *-ine* (meaning "of, r
 - **Morph** uses **OpenXmlHtml** when rasterizing HTML content.
 - **MapBundle** builds on **GeoConvert**, returning its bundled layers as GeoConvert feature collections.
 
-The result is a layered stack: low-level plumbing and shared assets at the bottom (OpenXmlHtml, OpenXmlStreaming, IconifyBundle), document generators in the middle (Excelsior, Parchment), and conversion/rendering on top (Morph, Naiad, PandocNet). The geospatial pair (GeoConvert → MapBundle) and the diff tooling (MsOfficeDiff) stand alongside as self-contained sub-families.
+The result is a layered stack: low-level plumbing and shared assets at the bottom (OpenXmlKit, OpenXmlHtml, IconifyBundle), document generators in the middle (Excelsior, Parchment), and conversion/rendering on top (Morph, Naiad, PandocNet). The geospatial pair (GeoConvert → MapBundle) and the diff tooling (MsOfficeDiff) stand alongside as self-contained sub-families.
